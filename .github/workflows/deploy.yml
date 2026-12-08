@@ -35,7 +35,7 @@ jobs:
           INPUT_SQL: ${{ github.event.inputs.sql }}
         run: |
           # 依相依順序；每支 SQL 都可以重複執行
-          ORDER="schema.sql backup.sql rooms-update.sql rooms-challenge.sql memo-widget.sql today-widget.sql"
+          ORDER="schema.sql backup.sql rooms-update.sql rooms-challenge.sql memo-widget.sql today-widget.sql tron-widget.sql"
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             if [ "$INPUT_SQL" = "all" ]; then wanted="$ORDER"; else wanted="$INPUT_SQL"; fi
           else
