@@ -22,6 +22,7 @@ import {
 import type { TagNames, Todo } from '../data/todos'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import { diffDays, newId, toDateKey } from '../utils/date'
+import { TronHomework } from './TronHomework'
 
 type Filter = 'all' | 'today' | 'overdue' | 'done'
 const FILTERS: { id: Filter; label: string }[] = [
@@ -192,6 +193,8 @@ export default function Todos() {
           <div className="h-full rounded-full bg-gradient-to-r from-primary to-primary-2 transition-all duration-500" style={{ width: `${percent}%` }} />
         </div>
       </div>
+
+      <TronHomework />
 
       <form onSubmit={quickAdd} className="flex gap-2 rounded-2xl bg-surface p-3 shadow-sm">
         <input

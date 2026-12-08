@@ -4,6 +4,12 @@ export const APP_VERSION: string = __APP_VERSION__
 export const BUILD_TIME: string = __BUILD_TIME__
 
 export const CHANGELOG: Record<string, string[]> = {
+  '1.12.0': [
+    '待辦頁新增「TronClass 作業」：電腦上的 Tron-Do 擴充功能會把海大 TronClass 待交作業同步過來，3 天內新出的標「新」，點一下直接開作業頁',
+    '主畫面小工具新增「作業」模式：Scriptable 的 Parameter 填「作業」，不用開 App 就看得到還有哪些作業、剩多久截止',
+    '主畫面小工具新增「月曆」模式：Parameter 填「月曆」，大尺寸顯示整個月、中尺寸顯示接下來 7 天，有待辦（藍點）或作業截止（橘點）的日子都會標出來',
+    '連結方式：備忘頁最下面「放到主畫面」→ 複製連結碼，貼到電腦 Tron-Do 的「設定 → 手機小工具」',
+  ],
   '1.11.1': ['修正 iPhone 上鍵盤收起後，下方分頁列卡在畫面中間的問題；打字時分頁列會先藏起來'],
   '1.11.0': [
     '單字複習改用 FSRS 演算法：依「隔多久還記得」安排下次複習，記得牢的字間隔拉得更長、容易忘的字更常出現；舊的熟練度會自動換算',
