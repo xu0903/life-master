@@ -28,6 +28,7 @@ import AccountPanel from './AccountPanel'
 import { APP_VERSION, formatBuildTime } from '../version'
 import { AutoNextToggle, DifficultyPicker } from './Practice'
 import Diagnostics from './Diagnostics'
+import WinterPlanImport from './WinterPlanImport'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import { useSpeechSettings } from '../hooks/useSpeechSettings'
 import type { AutoSpeak } from '../hooks/useSpeechSettings'
@@ -1076,6 +1077,10 @@ export default function Settings({ themeId, onThemeChange }: { themeId: string; 
 
       <Section title="✅ 管理習慣" desc="新增、改名、換圖示顏色、調整順序；也能設定每週次數、每日目標與提醒時間">
         <HabitManager />
+      </Section>
+
+      <Section title="寒假訓練計畫" desc="把寒假每日練習、國科會與多益的里程碑加進待辦，由待辦提醒通知你">
+        <WinterPlanImport />
       </Section>
 
       <Section title="💾 資料備份" desc="資料存在這台裝置的瀏覽器裡；開啟雲端備份，或定期匯出檔案，清除 Safari 資料或換手機時才不會遺失">
